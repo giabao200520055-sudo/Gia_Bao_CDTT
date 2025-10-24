@@ -1,0 +1,24 @@
+/* Đổi màu mũi tên */
+.swiper-button-next, 
+.swiper-button-prev {
+    color: #fe5000; /* Màu cam */
+}
+
+/* Khi hover vào nút điều hướng */
+.swiper-button-next:hover, 
+.swiper-button-prev:hover {
+    color: #ff8800; /* Màu cam sáng hơn khi hover */
+}
+
+
+/* Đổi màu mặc định của dấu chấm */
+.swiper-pagination-bullet {
+    background-color: #fe5000; /* Màu cam */
+    opacity: 0.6; /* Làm mờ nhẹ */
+}
+
+/* Đổi màu khi chấm được chọn */
+.swiper-pagination-bullet-active {
+    background-color: #ff8800; /* Màu cam sáng hơn */
+    opacity: 1; /* Đậm hơn */
+}

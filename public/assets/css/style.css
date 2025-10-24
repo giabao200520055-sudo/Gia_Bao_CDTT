@@ -1,0 +1,10 @@
+/* Ẩn thanh cuộn mặc định, nhưng vẫn cho cuộn */
+.scrollbar-hide::-webkit-scrollbar {
+  width: 0px;
+  background: transparent; /* Optional: just in case it's not fully hidden */
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
